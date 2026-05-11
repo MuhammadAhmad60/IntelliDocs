@@ -12,4 +12,4 @@ async def health():
         "app": settings.APP_NAME,
         "version": settings.APP_VERSION
     }
-
+print("How are you ")
